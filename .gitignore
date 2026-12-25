@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Xcode per-user settings (contain your Mac username)
+xcuserdata/
+*.xcuserstate
+
+# Build output
+build/
+DerivedData/
+*.app
+*.dmg
+*.ipa
+*.dSYM/
+*.dSYM.zip
